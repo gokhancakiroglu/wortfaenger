@@ -112,6 +112,33 @@
     }
   });
 
+  // ───────── 7.1: Firefox ─────────
+  // In Firefox the "🦊 Firefox'a ekle" buttons come first and the Chrome zip steps back. Both Firefox
+  // buttons point at the newest signed .xpi listed in firefox/updates.json (the file Firefox itself
+  // reads for updates), so a new Firefox version needs no change here.
+  const FF_ID = 'wortfaenger@gokhancakiroglu.github.io';
+  if (/Firefox\//.test(navigator.userAgent)) {
+    for (const [ff, zip] of [['dl-ff', 'dl'], ['dl-ff2', 'dl2']]) {
+      const a = $(ff);
+      const b = $(zip);
+      if (!a || !b) continue;
+      a.classList.replace('ghost', 'primary');
+      b.classList.replace('primary', 'ghost');
+      b.textContent = '⬇ Chrome için indir';
+      b.before(a);
+    }
+  }
+  fetch('firefox/updates.json', { cache: 'no-store' })
+    .then((r) => (r.ok ? r.json() : null))
+    .then((u) => {
+      const list = u && u.addons && u.addons[FF_ID] && u.addons[FF_ID].updates;
+      const last = Array.isArray(list) && list.length ? list[list.length - 1] : null;
+      const link = last && typeof last.update_link === 'string' ? last.update_link : '';
+      if (!/^https:\/\/gokhancakiroglu\.github\.io\/wortfaenger\/firefox\/[\w.-]+\.xpi$/.test(link)) return;
+      for (const id of ['dl-ff', 'dl-ff2']) if ($(id)) $(id).href = link;
+    })
+    .catch(() => {});
+
   // ───────── scenes: small scripted animations inside the "screens" ─────────
   // Each scene is a list of [wait ms, step(el)] that loops while the screen is on screen.
   // With "reduce motion" only the final frame is drawn.

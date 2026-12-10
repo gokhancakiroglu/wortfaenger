@@ -67,11 +67,15 @@
   <p class="lead">YouTube'da Almanca ve Türkçe altyazıyı birlikte gösteren, kelimeye tıklayınca anlamını açan, deyimleri ve bilmediğiniz kelimeleri işaretleyen, kaydettiğiniz kelimeleri kartlarla ve kısa testlerle size tekrar ettiren tarayıcı eklentisi. Kurulum yaklaşık 2 dakika sürer.</p>
 
   <div class="box warn">
-    <b>Önce bilin:</b> Eklenti yalnızca <b>bilgisayarda</b> çalışır (Windows, Mac ya da Linux; Chrome, Edge, Brave veya Opera). Telefon ve tablette çalışmaz.
+    <b>Önce bilin:</b> Eklenti yalnızca <b>bilgisayarda</b> çalışır (Windows, Mac ya da Linux; Chrome, Edge, Brave, Opera veya Firefox). Telefon ve tablette çalışmaz.
   </div>
 
   <div class="box">
     <b>Sprachbrücke zaten kurulu mu?</b> Yeniden kurmanız gerekmez; kelimeleriniz korunur. <a href="#gecis">Eski sürümden 7.0'a geçiş</a> bölümüne bakın.
+  </div>
+
+  <div class="box">
+    <b>Firefox mu kullanıyorsunuz?</b> Aşağıdaki adımlara gerek yok; Firefox'ta kurulum iki tıktır: <a href="#firefox">Firefox'ta kurulum</a>.
   </div>
 
   <h2>Kurulum adımları</h2>
@@ -162,10 +166,32 @@
         <li><b>Yeşil altı çizili kelimeler</b> bir deyimin parçasıdır; tıklayınca deyimin anlamı da çıkar.</li>
         <li><b>Noktalı altı çizili kelimeler</b> henüz bilmediğiniz kelimelerdir. Bildiklerinizi <b>✓ Biliyorum</b> ile işaretleyin, bir daha işaretlenmez.</li>
         <li><b>☆ Kaydet:</b> kelime, cümlesiyle birlikte saklanır; eklenti simgesinden "Tekrar"a girip kartlarla çalışırsınız.</li>
+        <li><b>Bu videoda bilmediğin 10 kelime:</b> video açılınca sağdaki panelin üstünde, videoda en sık geçen ve henüz bilmediğiniz 10 kelime çıkar. ☆ ile tek tek ya da <b>Hepsini kaydet</b> ile hepsini birden kaydedin; kelimeye tıklarsanız video o kelimenin geçtiği ilk cümleye gider. Kart ▾ ile küçülür; eklenti penceresindeki <b>"Videodan önce 10 kelime kartı"</b> ile kapatılır.</li>
+        <li><b>🎤 Gölgele</b> (<kbd>G</kbd>): her cümleden sonra video durur, cümleyi sesli tekrar edersiniz; doğru söylediğiniz kelimeler yeşil görünür ve yüzdeniz yazar. <kbd>Boşluk</kbd> devam, <kbd>S</kbd> cümleyi yeniden çalıp tekrar dinler, <kbd>Esc</kbd> kapatır. Yalnızca Chrome'da.</li>
         <li><kbd>R</kbd> aynı cümleyi tekrar tekrar çalar, <kbd>E</kbd> videoyu yavaşlatır. Video bitince ya da sağdaki paneldeki <b>📝 Test</b> ile o videodan kısa bir test çözersiniz.</li>
       </ul>
     </li>
   </ol>
+
+  <h2 id="firefox">Firefox'ta kurulum</h2>
+  <p>Firefox'ta zip açmak ya da klasör seçmek gerekmez. Masaüstünde Firefox 140 ya da daha yenisi gerekir (Windows, Mac, Linux).</p>
+  <ol class="steps">
+    <li>
+      <h3>"🦊 Firefox'a ekle"ye basın</h3>
+      <p><a href="https://gokhancakiroglu.github.io/wortfaenger/">Wortfänger'in sitesini</a> Firefox'ta açıp <b>🦊 Firefox'a ekle</b> düğmesine basın.</p>
+    </li>
+    <li>
+      <h3>"Yüklemeye devam et", sonra "Ekle"</h3>
+      <p>Firefox önce <b>"Firefox bu sitenin yazılım yüklemesini engelledi"</b> der: bu, eklenti mağaza yerine bu siteden geldiği için normaldir. <b>Yüklemeye devam et</b>'e, sonra açılan pencerede <b>Ekle</b>'ye basın. Eklenti Mozilla tarafından imzalanmıştır.</p>
+    </li>
+    <li>
+      <h3>Hazır</h3>
+      <p>Karşılama sayfası açılır. YouTube'da Almanca altyazılı bir video açın. Yeni sürümler Firefox üzerinden <b>kendiliğinden</b> gelir; hemen denetlemek için <code>about:addons</code> → çark simgesi → <b>"Güncellemeleri denetle"</b>.</p>
+    </li>
+  </ol>
+  <div class="box">
+    <b>Firefox'ta olmayanlar:</b> Firefox'ta konuşma tanıma olmadığı için <b>🎤 Söyle</b> ve <b>🎤 Gölgele</b> yoktur. Chrome'un çevirmeni de yoktur; Google Çeviri'ye ulaşılamazsa MyMemory kullanılır. Tek tıkla güncelleme şeridi yerine Firefox'un kendi güncellemesi çalışır. Kelimeleriniz her tarayıcıda ayrı saklanır: Chrome'dakileri taşımak için Chrome'da eklenti simgesi → <b>Yedek al / geri yükle</b> → <b>Yedeği indir</b>, sonra Firefox'ta aynı yerden dosyayı seçip <b>Geri yükle</b>.
+  </div>
 
   <h2>Web sayfalarında Almanca okumak</h2>
   <p>Almanca bir haber ya da makale sayfasında eklenti simgesine basıp <b>"🌐 Bu sayfada Almanca okuma modunu aç"</b>ı seçin (ya da sayfada sağ tıklayıp <b>"Wortfänger: bu sayfada okuma modunu aç"</b>ı seçin). Sonra bir kelimeye <b>çift tıklayın</b>: YouTube'daki kelime penceresinin aynısı açılır. Birkaç kelimeyi seçerseniz çıkan <b>"Wortfänger: çevir"</b> düğmesiyle hepsini birlikte çevirebilirsiniz.</p>
@@ -191,7 +217,16 @@
     </li>
   </ol>
   <div class="box">
-    <b>7.0'da neler yeni?</b>
+    <b>7.1'de gelenler</b>
+    <ul>
+      <li><b>Videodan önce 10 kelime:</b> video açılınca panelin üstünde o videoda en sık geçen ve bilmediğiniz 10 kelime; tek tek ya da hepsini birden kaydedin, tıklayınca geçtiği cümleye gidin.</li>
+      <li><b>Videoda gölgeleme (🎤 Gölgele, <kbd>G</kbd>):</b> her cümleden sonra video durur, cümleyi sesli tekrar edersiniz; hangi kelimeleri doğru söylediğinizi ve yüzdenizi görürsünüz. Chrome'da çalışır; mikrofon izni YouTube'a değil, yalnızca eklentiye verilir.</li>
+      <li><b>Firefox:</b> Wortfänger artık Firefox'ta da çalışır; sitedeki <b>🦊 Firefox'a ekle</b> ile iki tıkta kurulur, yeni sürümler kendiliğinden gelir. <a href="#firefox">Firefox'ta kurulum</a></li>
+      <li>Wortfänger 7.0 kuruluysa: YouTube'daki şeritte ya da sitede <b>⟳ Tek tıkla güncelle</b>.</li>
+    </ul>
+  </div>
+  <div class="box">
+    <b>7.0'da gelenler</b>
     <ul>
       <li><b>Yeni ad: Wortfänger</b> ("kelime avcısı", söylenişi "vort-fenger"). Sprachbrücke adını aynı adla tescilli bir marka olduğu için bıraktık. Eklenti aynı eklenti: kelimeleriniz, ayarlarınız ve yedekleriniz olduğu gibi kalır.</li>
       <li>Site yeni adreste: gokhancakiroglu.github.io/wortfaenger. Eski adres sizi oraya götürür.</li>
@@ -357,12 +392,14 @@
   <details>
     <summary>Yeni sürüm geldiğinde nasıl güncellerim?</summary>
     <p>Yeni sürüm çıktığında YouTube'da sağ üstte, eklenti penceresinde ve tekrar sayfasında <b>"Wortfänger … hazır"</b> şeridi görünür. Eklenti bunun için 6 saatte bir hazırlayanın web sitesindeki küçük bir sürüm dosyasına bakar.</p>
+    <p><b>⟳ Tek tıkla güncelle</b>'ye basın. İlk seferde Chrome, eklentinin klasörünü seçmenizi ve dosyaları düzenlemeye izin vermenizi ister (klasörün yeri: uzantılar sayfası → Wortfänger → "Ayrıntılar"); sonrası tek tık. Kelimeleriniz yerinde kalır. Tek tıkla güncelleme çalışmazsa şeritteki <b>Elle güncelle</b>'yi açın:</p>
     <ol>
       <li>İsterseniz önce eklenti simgesi → Yardım → <b>"Yedek al / geri yükle"</b> ile yedek alın.</li>
       <li>Şeritteki <b>İndir</b>'e basın. Zip'i ayıklayın ve içindeki <code>wortfaenger</code> klasörünün <b>içindekileri</b> eski eklenti klasörünün üzerine kopyalayın ("hedefteki dosyaları değiştir").</li>
       <li>Şeritteki <b>Güncellemeyi etkinleştir</b>'e basın. Eklenti yeni dosyalarla yeniden başlar ve "güncellendi" sayfası açılır. Sonra açık YouTube sekmelerini yenileyin (<kbd>F5</kbd>).</li>
     </ol>
     <p class="muted small">Dosyaları kopyalamadan etkinleştirirseniz eklenti eski sürümde kalır ve ne eksik olduğunu söyleyen bir sayfa açılır. Şerit yoksa 3. adım yerine uzantılar sayfasında Wortfänger kartındaki yenile (↻) düğmesine basın. Güncellemek için eklentiyi kaldırmanız gerekmez; "Kaldır" ile silerseniz kayıtlı kelimeleriniz de silinir.</p>
+    <p><b>Firefox'ta</b> bir şey yapmanız gerekmez: Firefox yeni sürümü kendisi kurar.</p>
   </details>
   <details>
     <summary>Kelimelerim nerede saklanıyor? Gizlilik</summary>
@@ -371,7 +408,7 @@
       <li>Kelimeleriniz, ilerlemeniz, izlediğiniz videoların listesi ve ayarlarınız yalnızca bu tarayıcıda saklanır.</li>
       <li>Çeviri için yalnızca çevrilecek metin Google Çeviri'ye (ulaşılamazsa MyMemory'ye), artikel ve Türkçe karşılıklar için yalnızca kelimenin kendisi Almanca Vikisözlük'e gönderilir.</li>
       <li>Okuma modu yalnızca sizin açtığınız sekmede çalışır; eklenti başka sayfaları okumaz.</li>
-      <li><b>🎤 Söyle</b> (gölgeleme) kullandığınızda sesiniz, Chrome'un kendi konuşma tanıma servisine (Google) gider; eklenti sesi saklamaz. Kullanmazsanız mikrofon hiç açılmaz.</li>
+      <li><b>🎤 Söyle</b> ve videodaki <b>🎤 Gölgele</b> kullanıldığında sesiniz, yalnızca bir cümle beklenirken Chrome'un konuşma tanıma servisine (Google) gider; eklenti sesi saklamaz. Kullanmazsanız mikrofon hiç açılmaz. Mikrofon izni YouTube'a ya da Netflix'e değil, yalnızca eklentiye verilir.</li>
       <li>Kelime kartlarındaki video kareleri ve kelimeleriniz yalnızca bu bilgisayarda saklanır.</li>
       <li>Yeni sürüm olup olmadığını öğrenmek için eklenti 6 saatte bir, hazırlayanın web sitesinden küçük bir sürüm dosyasını indirir. Bu sırada sizinle ilgili hiçbir bilgi gönderilmez.</li>
     </ul>
@@ -391,6 +428,10 @@
   <details>
     <summary>🎤 Söyle "mikrofon izni verilmedi" diyor</summary>
     <p>Tekrar sayfasının adres çubuğundaki mikrofon simgesine basıp izin verin. Bu özellik Chrome'un konuşma tanımasını kullanır; Brave gibi bazı tarayıcılarda çalışmayabilir.</p>
+  </details>
+  <details>
+    <summary>🎤 Gölgele "mikrofon izni verilmedi" diyor</summary>
+    <p>Kutudaki <b>Mikrofona izin ver</b> düğmesine basın: Wortfänger'in kendi küçük sayfası açılır. Oradaki düğmeye basıp Chrome sorunca <b>İzin ver</b> deyin, sonra videoya dönüp <kbd>S</kbd> ile tekrar deneyin. İzin YouTube'a değil, yalnızca eklentiye verilir; bir kez vermeniz yeter. Gölgeleme Firefox'ta yoktur, Brave gibi bazı tarayıcılarda çalışmayabilir.</p>
   </details>
   <details>
     <summary>Kelimelerin önündeki renkli noktalar ne demek?</summary>

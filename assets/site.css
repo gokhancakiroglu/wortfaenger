@@ -327,3 +327,8 @@ em.new { font-style: normal; font-size: .7em; font-weight: 800; color: var(--ink
 .listen-btn { font-size: 22px; }
 .voice-note { color: #FF8A8F; }
 @media (prefers-reduced-motion: reduce) { .play-btn.shake { animation: none; } }
+
+/* 7.1: real screenshots in the "Bir video izlerken" timeline; the 10-word card is a narrow panel */
+.session .shot { align-self: start; }
+.shot.tall { max-width: 330px; justify-self: center; }
+@media (min-width: 900px) { .shot.tall { justify-self: start; } }

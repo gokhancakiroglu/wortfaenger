@@ -40,16 +40,17 @@
   <section class="hero ink">
     <div class="wrap hero-grid">
       <div class="hero-text">
-        <a class="ribbon" href="#yeni-ad"><b>Yeni ad</b> Sprachbrücke artık Wortfänger · Netflix'te de Türkçe altyazı</a>
+        <a class="ribbon" href="#yeni"><b>Yeni 7.1</b> Videodan önce 10 kelime · videoda gölgeleme · Firefox</a>
         <h1>YouTube'da Almanca izle, Türkçe altyazıyla anla.</h1>
         <p class="lead">Almanca altyazının hemen altında Türkçesi çıkar. Bir kelimeye tıklayınca o cümledeki anlamı açılır; kaydettiğin kelimeleri sonra kartlarla tekrar edersin.</p>
         <div class="cta">
           <a id="dl" class="btn primary" href="https://github.com/gokhancakiroglu/wortfaenger/releases/download/v7.0.0/Wortfaenger-7.0.0.zip">⬇ Ücretsiz indir</a>
+          <a id="dl-ff" class="btn ghost" href="firefox/wortfaenger-7.1.0.xpi">🦊 Firefox'a ekle</a>
           <a class="btn ghost" href="#nasil">▶ Nasıl çalışır?</a>
           <a class="btn ghost" href="oyun.html">🎮 Hemen oyna</a>
           <a id="support-top" class="btn heart" href="#destek" hidden>💛 Destek ol</a>
         </div>
-        <p class="note">Sürüm <span id="ver">7.0.0</span> · Bilgisayarda Chrome, Edge, Brave ve Opera ile çalışır. Hesap yok, reklam yok, ücret yok.</p>
+        <p class="note">Sürüm <span id="ver">7.0.0</span> · Bilgisayarda Chrome, Edge, Brave, Opera ve Firefox ile çalışır. Hesap yok, reklam yok, ücret yok.</p>
       </div>
 
       <div class="screen screen-hero" data-scene="hero" role="img" aria-label="Almanca ve Türkçe altyazılı bir video. İmleç bir kelimenin üzerine gelince video duruyor ve kelimenin anlamı açılıyor.">
@@ -99,6 +100,14 @@
     <div class="wrap">
       <h2>Bir video izlerken</h2>
       <ol class="session">
+        <li id="yeni">
+          <span class="tc">Önce</span>
+          <div class="step-text">
+            <h3>Başlamadan: bu videonun 10 kelimesi <em class="new">yeni</em></h3>
+            <p>Video açılınca yan panelin üstünde, bu videoda en sık geçen ve henüz bilmediğin 10 kelime çıkar: artikelinin rengiyle, Türkçesi yanında. ☆ ile tek tek ya da <b>Hepsini kaydet</b> ile hepsini birden kelimelerine eklersin; izlerken onları tanırsın. Bir kelimeye tıklarsan video o kelimenin geçtiği ilk cümleye gider. Kartı ▾ ile küçültürsün; istemezsen ayarlardan kapatırsın.</p>
+          </div>
+          <figure class="shot tall"><img src="assets/ekran-10kelime.png" width="330" height="362" loading="lazy" alt="Yan panelin üstünde 'Bu videoda bilmediğin 6 kelime' kartı: die Bank, das Kino, holen, die Lust, drücken, der Daumen; her birinin Türkçesi, yanında yıldız ve altta 'Hepsini kaydet'."></figure>
+        </li>
         <li>
           <span class="tc">00:00</span>
           <div class="step-text">
@@ -158,6 +167,14 @@
             <div class="subs" aria-hidden="true"><p class="sub-de" lang="de">Ich habe morgen einen Termin.</p><p class="sub-tr">Yarın randevum var.</p></div>
           </div>
         </li>
+        <li>
+          <span class="tc">01:30</span>
+          <div class="step-text">
+            <h3>Gölgele: cümleyi sen de söyle <em class="new">yeni</em></h3>
+            <p><b>🎤 Gölgele</b>'ye ya da <b>G</b>'ye bas: video her cümleden sonra durur, sen cümleyi sesli tekrar edersin. Eklenti duyduğunu cümleyle karşılaştırır: doğru söylediğin kelimeler yeşil, kaçanlar kırmızı, yanında yüzden. <b>Boşluk</b> devam ettirir, <b>S</b> cümleyi yeniden çalıp seni bir daha dinler, <b>Esc</b> kapatır; bitince ortalaman görünür. Chrome'da çalışır. Sesin yalnızca cümle beklenirken Google'ın konuşma tanıma servisine gider; mikrofon izni YouTube'a değil, yalnızca eklentiye verilir.</p>
+          </div>
+          <figure class="shot"><img src="assets/ekran-golgele.png" width="640" height="252" loading="lazy" alt="Videonun üstünde Gölgele kutusu: 'Ich stehe um sieben Uhr auf und gehe zur Arbeit' cümlesi yeşil, yalnızca 'zur' kırmızı; altında '%90 doğru' ve duyulan cümle, 'Tekrar dene' ve 'Devam' düğmeleri."></figure>
+        </li>
       </ol>
     </div>
   </section>
@@ -172,7 +189,7 @@
           <p>Kaydettiğin kelimeler kartlarla sorulur: anlamı, artikeli, cümlenin boşluğu ya da kendi sesinle söylemen. Hangi kelimenin ne zaman sorulacağını eklenti kendi hesaplar; unuttuklarını daha sık sorar.</p>
         </div>
       </div>
-      <div class="feature" id="yeni">
+      <div class="feature">
         <figure class="shot"><img src="assets/ekran-zor.png" width="888" height="446" loading="lazy" alt="Kelimelerim sayfasında 'En zor kelimelerim' kutusu: en çok unutulan kelimeler, kaç kez unutuldukları ve 'Bunları şimdi çalış' düğmesi."></figure>
         <div class="feature-text">
           <h3>En zor kelimelerim</h3>
@@ -254,8 +271,9 @@
       <p class="intro">Wortfänger'in bütün özellikleri. Hepsi ücretsiz.</p>
       <div class="fgroups">
         <details class="fgroup" open>
-          <summary><h3>Videoda</h3><span class="fcount">15</span></summary>
+          <summary><h3>Videoda</h3><span class="fcount">17</span></summary>
           <ul class="flist">
+            <li><span class="fi" aria-hidden="true">🔟</span><p><b>Videodan önce 10 kelime</b> <em class="new">yeni</em> Videoda en sık geçen ve henüz bilmediğin 10 kelime panelin üstünde; tek tek ya da hepsini birden kaydet, tıklayınca geçtiği ilk cümleye git.</p></li>
             <li><span class="fi" aria-hidden="true">🔤</span><p><b>İki dilde altyazı</b> Almanca altyazının altında Türkçesi; bölünmüş satırlar cümleye birleşir, YouTube'un kendi altyazısı gizlenir.</p></li>
             <li><span class="fi" aria-hidden="true">⏸</span><p><b>Fareyle durdur</b> Fare altyazıya gelince video durur, çekince devam eder.</p></li>
             <li><span class="fi" aria-hidden="true">💬</span><p><b>Kelime penceresi</b> Kelimenin üzerinde bekle: kısa anlamı çıkar. Tıkla: o cümledeki anlamı, sözlük anlamı, temel biçimi, çoğulu, seviyesi, dilbilgisi notu ve 🔊 okunuşu.</p></li>
@@ -269,6 +287,7 @@
             <li><span class="fi" aria-hidden="true">⏯</span><p><b>Otomatik duraklatma</b> Q ile her cümleden sonra video durur; W Türkçe satırı gizler ya da gösterir.</p></li>
             <li><span class="fi" aria-hidden="true">🎧</span><p><b>Dinleme modu</b> L ile altyazı bulanıklaşır; yalnızca kulağınla anlarsın, takılınca fareyle açarsın.</p></li>
             <li><span class="fi" aria-hidden="true">✍</span><p><b>Dikte</b> Her cümleden sonra duyduğunu yazarsın; eklenti kelime kelime kontrol eder.</p></li>
+            <li><span class="fi" aria-hidden="true">🎤</span><p><b>Gölgeleme</b> <em class="new">yeni</em> G ile her cümleden sonra video durur, cümleyi sesli tekrar edersin; doğru söylediğin kelimeleri ve yüzdeni görürsün. Chrome'da.</p></li>
             <li><span class="fi" aria-hidden="true">📝</span><p><b>Video testi</b> O videonun kelimelerinden kısa test: anlam, boşluk doldurma, dikte. Video bitince önerilir.</p></li>
             <li><span class="fi" aria-hidden="true">📊</span><p><b>"% biliyorsun"</b> Videodaki kelimelerin ne kadarını bildiğini gösterir; izlediğin videoların küçük resimlerinde rozet olarak da çıkar.</p></li>
           </ul>
@@ -280,7 +299,7 @@
             <li><span class="fi" aria-hidden="true">🔁</span><p><b>Akıllı tekrar</b> Her kelime, unutmana yakın sorulur: Almancadan Türkçeye, Türkçeden Almancaya ve artikel kartı. Boşluk cevabı gösterir, 1–4 cevabı seçer.</p></li>
             <li><span class="fi" aria-hidden="true">🏞</span><p><b>Kartlarda resim</b> <em class="new">yeni</em> İsimlerin kartında Wikimedia'dan bir resim, yazarı ve lisansıyla; istemediğin resmi gizleyebilir ya da hepsini kapatabilirsin.</p></li>
             <li><span class="fi" aria-hidden="true">🖼</span><p><b>Video karesi</b> Kelime kartında, kelimeyi kaydettiğin andaki video karesi görünür.</p></li>
-            <li><span class="fi" aria-hidden="true">🎤</span><p><b>Söyle</b> Kartın cümlesini sesli söylersin; hangi kelimeleri doğru söylediğini gösterir.</p></li>
+            <li><span class="fi" aria-hidden="true">🎤</span><p><b>Söyle</b> Kartın cümlesini sesli söylersin; hangi kelimeleri doğru söylediğini gösterir. Chrome'da.</p></li>
             <li><span class="fi" aria-hidden="true">😓</span><p><b>En zor kelimelerim</b> En çok unuttuğun kelimeler; tek tıkla yalnızca onları çalış.</p></li>
             <li><span class="fi" aria-hidden="true">✅</span><p><b>Bildiğim kelimeler</b> İşaretlediğin kelimelerin listesi; istediğin zaman işareti kaldırırsın.</p></li>
             <li><span class="fi" aria-hidden="true">📦</span><p><b>Hazır paketler</b> 15 konu paketi ve gündelik Almancanın en sık 22.000 kelimesi, 100'lük paketler halinde (≈A1 – C1).</p></li>
@@ -324,12 +343,13 @@
           </ul>
         </details>
         <details class="fgroup" open>
-          <summary><h3>Ayarlar, yedek ve gizlilik</h3><span class="fcount">7</span></summary>
+          <summary><h3>Ayarlar, yedek ve gizlilik</h3><span class="fcount">8</span></summary>
           <ul class="flist">
             <li><span class="fi" aria-hidden="true">⚙️</span><p><b>Ayarlar</b> Yazı boyutu, altyazı yüksekliği, yavaş oynatma hızı, çeviri kaynağı (Google ya da YouTube); her özellik ayrı açılıp kapanır.</p></li>
             <li><span class="fi" aria-hidden="true">🧠</span><p><b>Chrome'un çevirmeni</b> Google Çeviri'ye ulaşılamazsa Chrome'un kendi çevirmeni devreye girer.</p></li>
+            <li><span class="fi" aria-hidden="true">🦊</span><p><b>Firefox</b> <em class="new">yeni</em> Bilgisayardaki Firefox'a tek tıkla eklenir, yeni sürümler kendiliğinden gelir. Firefox'ta konuşma tanıma olmadığı için Söyle ve Gölgeleme yok.</p></li>
             <li><span class="fi" aria-hidden="true">💾</span><p><b>Yedekleme</b> Yedek al, geri yükle ya da her şeyi sil.</p></li>
-            <li><span class="fi" aria-hidden="true">⟳</span><p><b>Tek tıkla güncelleme</b> Yeni sürüm ve duyurular eklentinin içinde görünür; kelimelerin korunur.</p></li>
+            <li><span class="fi" aria-hidden="true">⟳</span><p><b>Tek tıkla güncelleme</b> Chrome'da yeni sürüm ve duyurular eklentinin içinde görünür; kelimelerin korunur. Firefox güncellemeyi kendisi yapar.</p></li>
             <li><span class="fi" aria-hidden="true">✏️</span><p><b>Anlam düzeltmeleri</b> Yanlış bir anlamı tek tıkla bildir; düzeltmeler herkesin eklentisine gelir.</p></li>
             <li><span class="fi" aria-hidden="true">💬</span><p><b>Geri bildirim</b> Hata ve öneriler için hazır bir e-posta açılır; göndermeden önce okursun.</p></li>
             <li><span class="fi" aria-hidden="true">🔒</span><p><b>Gizlilik</b> Hesap yok, izleme yok; kelimelerin ve ilerlemen yalnızca kendi tarayıcında.</p></li>
@@ -345,11 +365,12 @@
       <details id="yeni-ad"><summary>Sprachbrücke'ye ne oldu?</summary><p>Sprachbrücke'nin yeni adı <b>Wortfänger</b>. Söylenişi "vort-fenger"; Almancada "kelime avcısı" demek: videoda kelimeleri yakalayıp kendi listene topluyorsun. Adı değiştirdik, çünkü Almanya'da aynı adla tescilli bir marka var. Eklenti aynı eklenti: kuruluysa yeniden kurma, eklentideki <b>⟳ Tek tıkla güncelle</b> düğmesine bas. Önce 6.2.1 ara güncellemesi gelir, hemen ardından yine tek tıkla Wortfänger 7.0. Kelimelerin, tekrar geçmişin, ayarların ve yedeklerin olduğu gibi kalır; eski yedek dosyaların da açılır. Eski adres (gokhancakiroglu.github.io/sprachbruecke) seni buraya getirir.</p></details>
       <details><summary>Ücretsiz mi?</summary><p>Evet, tamamen ücretsiz ve reklamsız; ücretli sürümü yok. Beğenen gönüllü olarak destek olabilir.</p></details>
       <details><summary>Netflix'te nasıl çalışır?</summary><p>Netflix'te Almanca altyazısı olan bir dizi ya da film açıp oynatın. Eklenti Netflix'in Almanca altyazı dosyasını okur, her satırın altına Türkçesini yazar; kelime penceresi, metin paneli, A/S/D ile cümle atlama, döngü, yavaşlatma, dinleme modu, dikte ve test YouTube'daki gibi çalışır. Kendi Netflix aboneliğiniz gerekir. Hangi yapımlarda Almanca altyazı olduğu ülkeye göre değişir; Almanya'da çoğu yapımda vardır. Netflix'in görüntüsü kopya korumalı olduğu için kelime kartında video karesi çıkmaz. Bazı ülkelerde Netflix Almanca altyazıyı ancak seçilince gönderir: eklenti "Almanca altyazıyı seçin" derse Netflix'in altyazı menüsünden bir kez Almanca altyazıyı seçin, gerisini eklenti yapar. Altyazı dosyası bir gün alınamazsa eklenti Netflix'in kendi Almanca satırının altına yalnızca Türkçesini yazar. Netflix sayfasını değiştirirse eklentinin güncellenmesi gerekebilir; yeni sürüm tek tıkla gelir.</p></details>
-      <details><summary>Telefonda çalışır mı?</summary><p>Hayır, eklenti bilgisayarda çalışır: Windows, Mac ya da Linux'ta Chrome, Edge, Brave veya Opera. Kaydettiğin kelimeleri telefonda çalışmak için bir tekrar dosyası indirebilirsin.</p></details>
+      <details><summary>Telefonda çalışır mı?</summary><p>Hayır, eklenti bilgisayarda çalışır: Windows, Mac ya da Linux'ta Chrome, Edge, Brave, Opera veya Firefox. Kaydettiğin kelimeleri telefonda çalışmak için bir tekrar dosyası indirebilirsin.</p></details>
+      <details id="firefox"><summary>Firefox'ta çalışır mı?</summary><p>Evet, 7.1'den beri. <b>🦊 Firefox'a ekle</b>'ye bas; Firefox "bu sitenin yazılım yüklemesini engelledi" derse <b>Yüklemeye devam et</b>, sonra <b>Ekle</b> de. Bu kadar: zip açmak, klasör seçmek yok. Yeni sürümler Firefox üzerinden kendiliğinden gelir. Masaüstünde Firefox 140 ya da daha yenisi gerekir. Firefox'ta konuşma tanıma olmadığı için 🎤 Söyle ve 🎤 Gölgele yok; Chrome'un çevirmeni de yok, Google Çeviri'ye ulaşılamazsa MyMemory kullanılır. Kelimelerin her tarayıcıda ayrı saklanır: Chrome'dakileri taşımak için Chrome'da eklenti simgesi → <b>Yedek al / geri yükle</b> → <b>Yedeği indir</b>, sonra Firefox'ta aynı yerden dosyayı seçip <b>Geri yükle</b>.</p></details>
       <details><summary>Hangi seviyeler için?</summary><p>A1'den C1'e. Yeni başlayanlar Türkçe satıra daha çok bakar; ilerleyenler Türkçeyi kapatıp yalnızca bilmediği kelimelere tıklar.</p></details>
       <details><summary>Güvenli mi? Verilerim nereye gidiyor?</summary><p>Hesap, kayıt ya da izleme yok. Kelimelerin ve ilerlemen yalnızca kendi tarayıcında saklanır. Çeviri için yalnızca çevrilecek metin Google Çeviri'ye, artikel ve anlamlar için yalnızca kelime Vikisözlük'e gider. Ayrıntılar: <a href="datenschutz.html">Datenschutzerklärung</a>.</p></details>
       <details><summary>Çeviriler doğru mu?</summary><p>Çeviriler makine çevirisidir, ara sıra yanlış olabilir. Yanlış bir anlam görürsen kelime penceresinden tek tıkla bildir; düzeltmeler herkesin eklentisine gelir.</p></details>
-      <details><summary>Neden Chrome Web Store'da değil?</summary><p>Eklenti doğrudan bu siteden dağıtılıyor; kurulum birkaç dakika sürer. Yeni sürümler eklentinin içinden tek tıkla gelir.</p></details>
+      <details><summary>Neden Chrome Web Store'da değil?</summary><p>Eklenti doğrudan bu siteden dağıtılıyor; kurulum birkaç dakika sürer. Yeni sürümler eklentinin içinden tek tıkla gelir. Firefox sürümü Mozilla'nın imzasıyla yine bu siteden gelir.</p></details>
     </div>
   </section>
 
@@ -364,9 +385,11 @@
       </ol>
       <div class="cta">
         <a id="dl2" class="btn primary" href="https://github.com/gokhancakiroglu/wortfaenger/releases/download/v7.0.0/Wortfaenger-7.0.0.zip">⬇ Ücretsiz indir</a>
+        <a id="dl-ff2" class="btn ghost" href="firefox/wortfaenger-7.1.0.xpi">🦊 Firefox'a ekle</a>
         <a class="btn ghost" href="kurulum.html">Resimli kurulum rehberi</a>
       </div>
-      <p class="small">Zaten kurulu mu? Yeni sürüm çıktığında YouTube'daki şeritte ve bu sayfanın üstünde <b>⟳ Tek tıkla güncelle</b> çıkar; kelimelerin korunur.</p>
+      <p class="small"><b>Firefox'ta</b> yalnızca <b>🦊 Firefox'a ekle</b>'ye bas, Firefox sorunca <b>Yüklemeye devam et</b> ve <b>Ekle</b> de; yukarıdaki adımlar Chrome, Edge, Brave ve Opera için.</p>
+      <p class="small">Zaten kurulu mu? Chrome'da yeni sürüm çıktığında YouTube'daki şeritte ve bu sayfanın üstünde <b>⟳ Tek tıkla güncelle</b> çıkar; kelimelerin korunur. Firefox yeni sürümü kendisi kurar.</p>
     </div>
   </section>
 
