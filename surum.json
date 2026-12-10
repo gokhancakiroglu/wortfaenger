@@ -1,7 +1,7 @@
 {
-  "latest": "7.0.0",
-  "message": "Sprachbrücke'nin yeni adı Wortfänger. Eklenti aynı: kelimeleriniz, ayarlarınız ve yedekleriniz olduğu gibi kalır. 7.0 ile Netflix'te de Almanca altyazının altında Türkçesi. Tek tıkla güncelleyebilirsiniz.",
-  "url": "https://gokhancakiroglu.github.io/wortfaenger/Wortfaenger-7.0.0.zip",
+  "latest": "7.1.0",
+  "message": "Wortfänger 7.1: video açılınca o videonun bilmediğin 10 kelimesi, videoda gölgeleme (🎤 Gölgele ya da G: cümleyi sen de söyle) ve Firefox desteği. Güncellemeden sonra açık YouTube ve Netflix sekmelerini bir kez yenileyin.",
+  "url": "https://gokhancakiroglu.github.io/wortfaenger/Wortfaenger-7.1.0.zip",
   "support": {
     "url": "https://ko-fi.com/gokhanc",
     "text": "Wortfänger ücretsiz ve reklamsız. Beğendiyseniz tek seferlik ya da aylık destek olabilirsiniz.",
@@ -10,5 +10,5 @@
   "feedback": {
     "email": "gokhancakiroglu@gmail.com"
   },
-  "at": "2026-12-09"
+  "at": "2026-12-10"
 }
