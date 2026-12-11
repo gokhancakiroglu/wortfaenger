@@ -1,0 +1,13 @@
+{
+  "addons": {
+    "wortfaenger@gokhancakiroglu.github.io": {
+      "updates": [
+        {
+          "version": "7.1.0",
+          "update_link": "https://gokhancakiroglu.github.io/wortfaenger/firefox/wortfaenger-7.1.0.xpi",
+          "update_hash": "sha256:3d0ccefc95f0caa47224640a19738c214fe6d23d7e549a30fefc7e3ee431752b"
+        }
+      ]
+    }
+  }
+}
